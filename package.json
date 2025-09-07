@@ -5,6 +5,9 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
+    "android-phone": "npx react-native run-android --deviceId='emulator-5554'",
+    "ios-phone": "npx react-native run-ios --simulator='iPhone 15 Pro Max'",
+    "run-both": "concurrently \"npm run start\" \"npm run android-phone\" \"npm run ios-phone\"",
     "lint": "eslint .",
     "start": "react-native start",
     "test": "jest"
